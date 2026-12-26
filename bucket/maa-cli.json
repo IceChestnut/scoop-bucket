@@ -1,10 +1,10 @@
 {
-    "version": "0.7.9",
+    "version": "0.8.0-beta.1",
     "description": "MAA命令行工具 | A simple CLI for MAA.",
     "homepage": "https://www.maa.plus/",
     "license": "AGPL-3.0",
-    "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.7.9/maa_cli-v0.7.9-x86_64-pc-windows-msvc.zip",
-    "hash": "e86fb6a83715f7f8db357b3d5396a5eac77b1f1b175995c42a60cf0684a1cd57",
+    "url": "https://github.com/MaaAssistantArknights/maa-cli/releases/download/v0.8.0-beta.1/maa_cli-v0.8.0-beta.1-x86_64-pc-windows-msvc.zip",
+    "hash": "5b934273a2b12b2e9aacf0a84547da6717ac583088e57a4107df2c50a8e2c6db",
     "extract_dir": "maa_cli-x86_64-pc-windows-msvc",
     "bin": "maa.exe",
     "checkver": {
